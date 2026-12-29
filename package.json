@@ -1,6 +1,6 @@
 {
 	"name": "@farm-investimentos/front-mfe-libs-ts",
-	"version": "4.3.1",
+	"version": "4.4.0",
 	"author": "farm investimentos",
 	"description": "",
 	"license": "ISC",
@@ -55,7 +55,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git://github.com/Farm-Investimentos/front-mfe-libs-ts.git"
+		"url": "git+https://github.com/Farm-Investimentos/front-mfe-libs-ts.git"
 	},
 	"publishConfig": {
 		"@farm-investimentos:registry": "https://registry.npmjs.org"
